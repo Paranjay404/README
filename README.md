@@ -30,7 +30,9 @@ My projects show how I apply and extend what I know. They are built as opportuni
 
 ## The direction I am working toward
 
-I want to contribute to practical software and AI products with teams that value dependable learning, honest communication, and steady improvement. I am interested in opportunities where I can help with meaningful implementation work while receiving guidance and developing stronger professional fundamentals.
+I am exploring two possible directions: **software engineering** and **quantum computing**. Software engineering is my more developed practical area, especially Python and backend development. Quantum computing is a long-term interest that I plan to approach alongside stronger foundations in mathematics, physics, and computing.
+
+I want to contribute to meaningful software or research-oriented teams that value dependable learning, honest communication, and steady improvement. I am interested in opportunities where I can help with practical work while receiving guidance and developing stronger professional and technical foundations.
 
 ## Where I am today
 
@@ -45,4 +47,5 @@ This section gives a grounded view of what I can contribute now and what I am st
 | Software design | **Still developing** | Familiar with modular structure, role-based flows, classes, API organization, and technical documentation |
 | AI applications | **Actively building** | Developing local document ingestion, retrieval, and cited responses in Amadeus |
 | Computational neuroscience | **Exploring basics** | Learning the scientific and computational ideas behind neurons and neural systems |
+| Quantum computing | **Exploring a long-term interest** | Beginning to consider the field while recognizing that further work in mathematics, physics, programming, and quantum concepts is needed |
 | Scientific and mathematical reasoning | **Continuing to strengthen** | Applying logic, versioning, state modeling, algorithms, and measurable behavior while expanding formal foundations |
