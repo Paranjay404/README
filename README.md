@@ -1,50 +1,41 @@
 # Hi, I'm Paranjay 👋
 
-I'm a computer science student building software through projects and steady, hands-on learning. I'm especially interested in Python, backend systems, databases, AI applications, and understanding how complex ideas can be turned into useful tools.
+I am a computer science student who enjoys turning technical ideas into reliable, understandable software. My work focuses on Python, backend systems, databases, and applied AI, with a growing interest in computational science.
 
-I am still early in my journey, and I am comfortable saying where I have experience and where I am still learning. What I bring is curiosity, consistency, a willingness to ask questions, and the motivation to improve through real feedback and practice.
+I bring structured project work, practical debugging, and a strong willingness to learn quickly. I can contribute independently on well-defined tasks and communicate clearly when I need context or a second look.
 
-## What I'm working on
+## What I can contribute
 
-- **Building:** [Amadeus](https://github.com/Paranjay404/amadeus), a private, local-first AI assistant for document search and cited answers
-- **Strengthening:** Core C programming fundamentals
-- **Learning:** The basics of computational neuroscience
+- Build modular Python applications and command-line tools
+- Design and implement FastAPI endpoints backed by persistent data
+- Model state, versioning, authentication, and basic role-based workflows
+- Develop document ingestion and retrieval features for local AI applications
+- Improve existing code through testing, debugging, documentation, and iteration
+- Approach unfamiliar problems systematically and turn feedback into concrete next steps
 
-## Selected work
+## What I am developing
 
-My projects show how I apply and extend what I know. They are built as opportunities to learn, not as claims of professional mastery.
-
-| Project | What I built | Concepts and technologies used | Date |
-| --- | --- | --- | --- |
-| [Amadeus](https://github.com/Paranjay404/amadeus) | A private, local-first AI assistant | Python, local document ingestion, retrieval, cited responses, and a growing technical architecture | Dec 2026 |
-| [Offline Sync System](https://github.com/Paranjay404/SYNC-SYSTEM-PROJECT) | A backend for synchronizing documents across devices | FastAPI, PostgreSQL, versioning, offline edits, automatic merging, and conflict resolution | Oct 2026 |
-| [Student Report Management System](https://github.com/Paranjay404/Project-2-Student-Management-System) | Object-oriented student report management | Python classes, grade calculation, report generation, and simulated email notifications | Aug 2026 |
-| [Airline Reservation System](https://github.com/Paranjay404/Project-1-Flight-Management-System) | A modular flight and booking CLI | Authentication, role-based menus, CSV persistence, passengers, flights, and bookings | Jul/Aug 2026 |
-
-## How I learn and grow
-
-- **Learn by building:** I turn concepts into complete projects, then improve the code and architecture through iteration.
-- **Take feedback seriously:** I use reviews and criticism to identify gaps rather than avoid them.
-- **Strengthen fundamentals:** I am developing low-level understanding alongside backend, database, AI, and scientific concepts.
-- **Stay accountable:** I document progress, ask why a solution works, and aim to become more independent over time.
-
-## The direction I am working toward
-
-I am primarily developing toward **software engineering**, with practical interests in Python, backend systems, databases, and AI applications. Alongside engineering, I also have a broader **research interest** in emerging and interdisciplinary areas of computing and science, as I continue to strengthen my mathematics and scientific foundations.
-
-I want to contribute to meaningful software or research-oriented teams that value dependable learning, honest communication, and steady improvement. I am interested in opportunities where I can help with practical work while receiving guidance and developing stronger professional and technical foundations.
-
-## Where I am today
-
-This section gives a grounded view of what I can contribute now and what I am still developing. It is not a list of expert-level skills; it is a starting point for useful work and future growth. I am at the basics in backend technologies and may need help here and there, even after completing a project.
-
-| Area | Practical level | What that means now |
+| Area | Current capability | Area of growth |
 | --- | --- | --- |
-| Python | **Have built with it** | Object-oriented systems, CLI applications, file storage, report logic, and backend services |
-| C | **Learning fundamentals** | Building core syntax and low-level programming understanding through practice |
-| FastAPI and backend APIs | **Learning the basics** | Used FastAPI to build a working sync project, including versioned endpoints and data validation, while continuing to develop confidence and depth |
-| PostgreSQL and persistence | **Learning the basics** | Used PostgreSQL and CSV storage in project work, including synchronization and version history, while still improving my understanding of database concepts |
-| Software design | **Still developing** | Familiar with modular structure, role-based flows, classes, API organization, and technical documentation |
-| AI applications | **Actively building** | Developing local document ingestion, retrieval, and cited responses in Amadeus |
-| Computational neuroscience | **Exploring basics** | Learning the scientific and computational ideas behind neurons and neural systems |
-| Scientific and mathematical reasoning | **Continuing to strengthen** | Applying logic, versioning, state modeling, algorithms, and measurable behavior while expanding formal foundations |
+| Python | Built object-oriented systems, CLIs, reports, and backend services | Deeper Python idioms, testing, and software design |
+| C | Working through core syntax and low-level fundamentals | Memory management and systems-level concepts |
+| FastAPI | Used FastAPI for versioned endpoints and data validation | API architecture, authentication, and test coverage |
+| PostgreSQL | Used PostgreSQL and CSV storage for versioned document data | Query optimization, schema design, and transactions |
+| AI applications | Building local document ingestion, retrieval, and cited responses | Evaluation, retrieval quality, and production architecture |
+| Computational science | Exploring neural and scientific computation concepts | Mathematical foundations and research methods |
+
+## Selected projects
+
+| Project | My contribution | Technologies |
+| --- | --- | --- |
+| [Amadeus](https://github.com/Paranjay404/amadeus) | Designed and built a private, local-first assistant for document search and cited answers | Python, document ingestion, retrieval, local AI |
+| [Offline Sync System](https://github.com/Paranjay404/SYNC-SYSTEM-PROJECT) | Built a backend that synchronizes offline edits across devices with version history and conflict resolution | FastAPI, PostgreSQL, versioning, automatic merging |
+| [Student Report Management System](https://github.com/Paranjay404/Project-2-Student-Management-System) | Built an object-oriented system for grades, reports, and simulated email notifications | Python, OOP, report generation |
+| [Airline Reservation System](https://github.com/Paranjay404/Project-1-Flight-Management-System) | Built a modular CLI for authentication, passengers, flights, and bookings | Python, role-based menus, CSV persistence |
+
+## How I work
+
+- **Requirements into structure:** I break ambiguous problems into clear models and manageable pieces.
+- **Evidence over assumptions:** I verify behavior by building, testing, tracing failures, and reviewing the result.
+- **Fundamentals alongside practice:** I strengthen low-level and scientific concepts while shipping real projects.
+- **Useful communication:** I document decisions, explain constraints, ask focused questions, and accept feedback directly.
