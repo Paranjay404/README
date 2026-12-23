@@ -22,7 +22,6 @@ The labels below reflect what I can demonstrate through my projects or am active
 | PostgreSQL and persistence | **Applied foundations** | Used PostgreSQL, CSV storage, row locking, and version history in project work |
 | Software design | **Developing** | Modular code, role-based flows, object-oriented classes, API structure, and technical documentation |
 | Artificial intelligence applications | **Active learner / building** | Developing Amadeus with local document ingestion, retrieval, and cited responses |
-| HTML, CSS, and JavaScript | **Practiced foundations** | Used browser-side HTML, CSS, and JavaScript in earlier project work |
 | Computational neuroscience | **Exploring basics** | Learning the scientific and computational ideas behind neurons and neural systems |
 | Mathematical and scientific thinking | **Developing** | Applying logical reasoning, versioning, system-state modeling, algorithms, and measurable project behavior while continuing to strengthen formal foundations |
 
