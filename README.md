@@ -34,14 +34,14 @@ I want to contribute to practical software and AI products with teams that value
 
 ## Where I am today
 
-This section gives a grounded view of what I can contribute now and what I am still developing. It is not a list of expert-level skills; it is a starting point for useful work and future growth.
+This section gives a grounded view of what I can contribute now and what I am still developing. It is not a list of expert-level skills; it is a starting point for useful work and future growth. I am at the basics in backend technologies and may need help here and there, even after completing a project.
 
 | Area | Practical level | What that means now |
 | --- | --- | --- |
 | Python | **Have built with it** | Object-oriented systems, CLI applications, file storage, report logic, and backend services |
 | C | **Learning fundamentals** | Building core syntax and low-level programming understanding through practice |
-| FastAPI and backend APIs | **Foundations demonstrated** | Implemented versioned endpoints, synchronization flows, conflict handling, and data validation |
-| PostgreSQL and persistence | **Foundations demonstrated** | Used CSV and database storage, row locking, version history, and basic data modeling in projects |
+| FastAPI and backend APIs | **Learning the basics** | Used FastAPI to build a working sync project, including versioned endpoints and data validation, while continuing to develop confidence and depth |
+| PostgreSQL and persistence | **Learning the basics** | Used PostgreSQL and CSV storage in project work, including synchronization and version history, while still improving my understanding of database concepts |
 | Software design | **Still developing** | Familiar with modular structure, role-based flows, classes, API organization, and technical documentation |
 | AI applications | **Actively building** | Developing local document ingestion, retrieval, and cited responses in Amadeus |
 | Computational neuroscience | **Exploring basics** | Learning the scientific and computational ideas behind neurons and neural systems |
