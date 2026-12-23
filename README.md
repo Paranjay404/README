@@ -10,21 +10,6 @@ I aspire to build technology that is thoughtful, useful, and genuinely helpful t
 - **Strengthening:** Fundamentals of C programming
 - **Learning:** The basics of computational neuroscience
 
-## Current skill profile
-
-The labels below reflect what I can demonstrate through my projects or am actively learning. They are a snapshot of progress, not a claim of expert mastery.
-
-| Area | Working level | Evidence / current focus |
-| --- | --- | --- |
-| Python programming | **Applied** | Built object-oriented systems, CLI applications, file storage, report logic, and backend services |
-| C programming | **Learning fundamentals** | Currently studying core syntax and programming fundamentals |
-| FastAPI and backend APIs | **Applied foundations** | Designed versioned endpoints, offline synchronization, conflict handling, and data validation |
-| PostgreSQL and persistence | **Applied foundations** | Used PostgreSQL, CSV storage, row locking, and version history in project work |
-| Software design | **Developing** | Modular code, role-based flows, object-oriented classes, API structure, and technical documentation |
-| Artificial intelligence applications | **Active learner / building** | Developing Amadeus with local document ingestion, retrieval, and cited responses |
-| Computational neuroscience | **Exploring basics** | Learning the scientific and computational ideas behind neurons and neural systems |
-| Mathematical and scientific thinking | **Developing** | Applying logical reasoning, versioning, system-state modeling, algorithms, and measurable project behavior while continuing to strengthen formal foundations |
-
 ## Selected work
 
 These projects are the practical credentials behind my learning — each one represents problems solved, concepts applied, and a step forward in my growth.
@@ -46,3 +31,18 @@ These projects are the practical credentials behind my learning — each one rep
 ## The direction I am working toward
 
 My long-term aim is to contribute to ambitious products at the intersection of software, AI, and human understanding. I know I have much to learn, and that is exactly what makes the journey meaningful — I will keep building, keep asking better questions, and keep becoming more capable over time.
+
+## Current skill profile
+
+This is a practical view of what I can contribute today and the areas I am continuing to develop. These labels describe demonstrated experience or active learning, not expert mastery.
+
+| Area | Working level | Evidence / current focus |
+| --- | --- | --- |
+| Python programming | **Applied** | Built object-oriented systems, CLI applications, file storage, report logic, and backend services |
+| C programming | **Learning fundamentals** | Currently studying core syntax and programming fundamentals |
+| FastAPI and backend APIs | **Applied foundations** | Designed versioned endpoints, offline synchronization, conflict handling, and data validation |
+| PostgreSQL and persistence | **Applied foundations** | Used PostgreSQL, CSV storage, row locking, and version history in project work |
+| Software design | **Developing** | Modular code, role-based flows, object-oriented classes, API structure, and technical documentation |
+| Artificial intelligence applications | **Active learner / building** | Developing Amadeus with local document ingestion, retrieval, and cited responses |
+| Computational neuroscience | **Exploring basics** | Learning the scientific and computational ideas behind neurons and neural systems |
+| Mathematical and scientific thinking | **Developing** | Applying logical reasoning, versioning, system-state modeling, algorithms, and measurable project behavior while continuing to strengthen formal foundations |
